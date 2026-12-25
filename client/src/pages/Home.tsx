@@ -1,7 +1,9 @@
 
+import AppPromoProduct from "../components/Home/AppPromoProduct"
 import Features from "../components/Home/Features"
 import Hero from "../components/Home/Hero"
 import HomeCategories from "../components/Home/HomeCategories"
+import  NewsLetters from "../components/Home/NewsLetters"
 import PopularProducts from "../components/Home/PopularProducts"
 
 
@@ -12,6 +14,8 @@ const Home = () => {
       <Features/>
       <HomeCategories/>
       <PopularProducts/>
+      <AppPromoProduct />
+      <NewsLetters />
     </div>
   )
 }
